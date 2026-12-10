@@ -6,4 +6,4 @@
 
 An original inspired-by DIY recipe recreating the Dior Sauvage scent at home from its public notes. An entry for [make.fun's "Sauvage at Home: One DIY Recipe" bounty](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82).
 
-`main.py` writes the recipe text to `/output/entry.txt`. The formula is weighed in grams for one 10 g batch at 18% EDP: an ambroxan-led base (48% of the concentrate) under a Calabrian bergamot FCF opening and a Sichuan pepper, lavender and star anise heart, with two 14-day rests and full home-blending safety notes.
+`main.py` renders the recipe text to `/output/entry.txt` from a weighed formula table: one 10g batch at 20% EDP, 2.00g of concentrate (top 28% / heart 30% / base 42%) built only from the six public notes — Calabrian bergamot FCF over a Sichuan pepper, lavender and star anise heart, on an ambroxan-led base with trace vanilla. Percentages are computed from the grams, the dilution math is printed in the entry (2/10g = 20% EDP), and the process runs two 14-day rests with a chill-and-filter finish plus full home-blending safety notes.
